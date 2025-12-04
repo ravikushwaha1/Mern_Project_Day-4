@@ -5,17 +5,18 @@ import LeadersTomorrowComponent from "./leaders-tomorrow/leaders-tomorrow-compon
 import PostionComponent from "./positioning/position-component";
 import SymbolOfExcellenceComponent from "./symbol-of-excellence/symbol-of-execllence-component";
 import TrustedbyComponent from "./trusted-by/trusted-by-component";
-
+import GlanceByComponent from "./glance/glance-by-component";
 
 function App() {
   return (
     <div>
-      {/* <HelloWorldComponent /> */}
-      {/* <FlexBoxComponent /> */}
-      {/* <LeadersTomorrowComponent /> */}
-      {/* <SymbolOfExcellenceComponent /> */}
-       {/*<PostionComponent /> */}
-      <TrustedbyComponent />
+       {/*<HelloWorldComponent /> 
+       <FlexBoxComponent /> 
+       <LeadersTomorrowComponent /> 
+       <SymbolOfExcellenceComponent /> 
+       <PostionComponent />
+      <TrustedbyComponent />*/}
+      <GlanceByComponent />
     </div>
   );
 }
